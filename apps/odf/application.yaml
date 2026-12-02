@@ -6,8 +6,8 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/ai-grid-cloud/ai-grid-cluster-gitops.git
-    targetRevision: HEAD
+    repoURL: https://github.com/valdar/ai-grid-cluster-gitops.git
+    targetRevision: testing-RHAI-13671
     path: apps/odf/chart
     helm:
       releaseName: odf
